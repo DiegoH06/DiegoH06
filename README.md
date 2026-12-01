@@ -6,17 +6,19 @@ Me interesa trabajar en aplicaciones de escritorio, móviles y web, explorando d
 
 ## Tecnologías
 
-**Lenguajes y desarrollo**
+**Lenguajes de programación**
 
-[![My Skills](https://skillicons.dev/icons?i=cs,cpp,c,java,kotlin,python,js,html,css)](https://skillicons.dev)
+[![Languages](https://skillicons.dev/icons?i=cs,cpp,c,java,kotlin,python,js,php,html,css)](https://skillicons.dev)
 
 **Frameworks y herramientas**
 
-[![My Tools](https://skillicons.dev/icons?i=dotnet,visualstudio,visualstudiocode,androidstudio,git,github)](https://skillicons.dev)
+[![Tools](https://skillicons.dev/icons?i=dotnet,vue,visualstudio,androidstudio,git,github)](https://skillicons.dev)
 
 **Bases de datos**
 
-SQL Server · PostgreSQL · MySQL
+[![Databases](https://skillicons.dev/icons?i=sqlserver,postgres,mysql,sqlite)](https://skillicons.dev)
+
+SQL Server
 
 ## Áreas de interés
 
