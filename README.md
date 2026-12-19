@@ -12,7 +12,7 @@ Me interesa trabajar en aplicaciones de escritorio, móviles y web, explorando d
 
 **Desarrollo web**
 
-[![Web](https://skillicons.dev/icons?i=html,css,vue)](https://skillicons.dev)
+[![Web](https://skillicons.dev/icons?i=html,css,vue,nuxt)](https://skillicons.dev)
 
 **Frameworks y herramientas**
 
